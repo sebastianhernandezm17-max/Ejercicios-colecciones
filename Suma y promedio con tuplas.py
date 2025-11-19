@@ -1,0 +1,6 @@
+x = input("Introduce las notas: ")
+x = tuple([int(n) for n in x.split()])
+suma = sum(x)
+promedio = suma / len(x)
+print("Suma =", suma)
+print("Promedio =", promedio)
